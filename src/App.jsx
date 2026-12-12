@@ -1,7 +1,11 @@
 import CardList from "./components/CardList";
 import Section from "./components/Section";
 import Title from "./components/Title";
+import Gallery from "./components/Gallery";
+import GalleryItem from "./components/GalleryItem";
+import painitings from "../paintings.json";
 import "./App.css";
+
 
 
 // const text = "Hello";
@@ -21,28 +25,42 @@ import "./App.css";
 function App() {
   // const names = ["Pavlo", "Oleg", "Vlad", "Dima"];
 
-     const phones = [
-    { id: 1, name: "iPhone 12", price: 999 },
-    { id: 2, name: "Samsung Galaxy S21", price: 899 },
-    { id: 3, name: "Google Pixel 5", price: 699 },
-    { id: 4, name: "OnePlus 9", price: 729 },
-    { id: 5, name: "Xiaomi Mi 11", price: 749 },
-    { id: 6, name: "Sony Xperia 1 II", price: 1199 },
-    { id: 7, name: "LG Velvet", price: 599 },
-    { id: 8, name: "Motorola Edge Plus", price: 999 },
-    { id: 9, name: "Nokia 8.3", price: 699 },
-    { id: 10, name: "Asus ROG Phone 5", price: 999 },
-  ];
+  //    const phones = [
+  //   { id: 1, name: "iPhone 12", price: 999 },
+  //   { id: 2, name: "Samsung Galaxy S21", price: 899 },
+  //   { id: 3, name: "Google Pixel 5", price: 699 },
+  //   { id: 4, name: "OnePlus 9", price: 729 },
+  //   { id: 5, name: "Xiaomi Mi 11", price: 749 },
+  //   { id: 6, name: "Sony Xperia 1 II", price: 1199 },
+  //   { id: 7, name: "LG Velvet", price: 599 },
+  //   { id: 8, name: "Motorola Edge Plus", price: 999 },
+  //   { id: 9, name: "Nokia 8.3", price: 699 },
+  //   { id: 10, name: "Asus ROG Phone 5", price: 999 },
+  // ];
 
 
 
 
   return (
     <>
+<Gallery data={painitings} />
+<GalleryItem></GalleryItem>
+
+
+
+
+
+
+
+
+
+
+
+
     {/* //components */}
     
 {/* <Title text = "Заголовок перво страницы"/> */}
-
+{/* 
     <Section css = "section1">
     <Title text = "Заголовок первой страницы"/>
     </Section>
@@ -61,17 +79,7 @@ function App() {
     </Section>
     
    
-
-
-
-
-
-
-
-
-
-
-
+ */}
 
 
 
