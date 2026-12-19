@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Іван",
+    "age": 25,
+    "city": "Київ",
+    "isActive": true,
+    "skills": ["HTML", "CSS", "JavaScript"],
+    "address": {
+      "street": "Шевченка",
+      "house": 10
+    }
+  },
+  {
+    "id": 2,
+    "name": "Марія",
+    "age": 45,
+    "city": "Львів",
+    "isActive": true,
+    "skills": ["React", "JavaScript"],
+    "address": {
+      "street": "Франка",
+      "house": 15
+    }
+  },
+  {
+    "id": 3,
+    "name": "Олег",
+    "age": 30,
+    "city": "Одеса",
+    "isActive": false,
+    "skills": ["HTML", "CSS"],
+    "address": {
+      "street": "Центральна",
+      "house": 5
+    }
+  },
+  {
+    "id": 4,
+    "name": "Анна",
+    "age": 27,
+    "city": "Харків",
+    "isActive": true,
+    "skills": ["JavaScript", "React", "Node.js"],
+    "address": {
+      "street": "Садова",
+      "house": 20
+    }
+  },
+  {
+    "id": 5,
+    "name": "Андрій",
+    "age": 60,
+    "city": "Дніпро",
+    "isActive": false,
+    "skills": ["HTML", "CSS", "Figma"],
+    "address": {
+      "street": "Миру",
+      "house": 8
+    }
+  },
+  {
+    "id": 6,
+    "name": "Софія",
+    "age": 24,
+    "city": "Київ",
+    "isActive": true,
+    "skills": ["React", "TypeScript"],
+    "address": {
+      "street": "Лісова",
+      "house": 12
+    }
+  },
+  {
+    "id": 7,
+    "name": "Максим",
+    "age": 28,
+    "city": "Львів",
+    "isActive": true,
+    "skills": ["JavaScript", "Vue"],
+    "address": {
+      "street": "Зелена",
+      "house": 25
+    }
+  },
+  {
+    "id": 8,
+    "name": "Олена",
+    "age": 21,
+    "city": "Чернівці",
+    "isActive": false,
+    "skills": ["HTML", "CSS"],
+    "address": {
+      "street": "Головна",
+      "house": 3
+    }
+  },
+  {
+    "id": 9,
+    "name": "Дмитро",
+    "age": 32,
+    "city": "Івано-Франківськ",
+    "isActive": true,
+    "skills": ["React", "JavaScript", "Node.js"],
+    "address": {
+      "street": "Незалежності",
+      "house": 17
+    }
+  },
+  {
+    "id": 10,
+    "name": "Наталія",
+    "age": 26,
+    "city": "Тернопіль",
+    "isActive": true,
+    "skills": ["JavaScript", "CSS"],
+    "address": {
+      "street": "Квіткова",
+      "house": 9
+    }
+  }
+]

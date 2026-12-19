@@ -4,6 +4,8 @@ import Title from "./components/Title";
 import Gallery from "./components/Gallery";
 import GalleryItem from "./components/GalleryItem";
 import painitings from "../paintings.json";
+import students from "../daten.json"
+import StundensList from "./components/stundens/StundensList";
 import "./App.css";
 
 
@@ -23,6 +25,7 @@ import "./App.css";
 // const linkfacebook = "https://www.facebook.com/";
 
 function App() {
+  
   // const names = ["Pavlo", "Oleg", "Vlad", "Dima"];
 
   //    const phones = [
@@ -38,13 +41,62 @@ function App() {
   //   { id: 10, name: "Asus ROG Phone 5", price: 999 },
   // ];
 
-
-
-
   return (
     <>
-<Gallery data={painitings} />
-<GalleryItem></GalleryItem>
+
+<StundensList stundents={students}/>
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    {/* //components */}
+    
+{/* <Title text = "Заголовок перво страницы"/> */}
+{/* 
+    <Section css = "section1">
+    <Title text = "Заголовок первой страницы"/>
+    </Section>
+    <Section css = "section2">
+    <Title text = "Заголовок второй страницы"/>
+    </Section>
+    <Section css = "section3">
+    <Title text = "Заголовок третьей страницы"/>
+    </Section>
+    <Section css = "section4">
+    <Title text = "Заголовок четвертой страницы"/>
+    </Section>
+    <Section css = "section4">
+    <Title text = "Заголовок четвертой страницы"/>
+    <CardList data={phones}/>
+    </Section>
+    
+   
+ */}
+
+
+
+
+
+
+
+
+
 
 
 
@@ -113,4 +165,5 @@ function App() {
   );
 
 }
+
 export default App;
